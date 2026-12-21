@@ -1,0 +1,21 @@
+{
+  "name": "pulseboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+  "build": "tsc",
+  "start": "node dist/server.js",
+  "build:test": "tsc -p tsconfig.test.json",
+  "test": "npm run build:test && node --test dist-test/tests/*.test.js",
+  "lint": "echo \"Add eslint here if needed\" && node -e \"process.exit(0)\""
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.2"
+  }
+}
