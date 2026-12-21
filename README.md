@@ -1,7 +1,7 @@
 # PulseBoard
 
-[![CI](https://github.com/<owner>/<repo>/actions/workflows/ci.yml/badge.svg)](https://github.com/<owner>/<repo>/actions/workflows/ci.yml)
-[![Security](https://github.com/<owner>/<repo>/actions/workflows/security.yml/badge.svg)](https://github.com/<owner>/<repo>/actions/workflows/security.yml)
+[![CI](https://github.com/jbooz/pulseboard/actions/workflows/ci.yml/badge.svg)](https://github.com/jbooz/pulseboard/actions/workflows/ci.yml/badge.svg)
+[![Security](https://github.com/jbooz/pulseboard/actions/workflows/security.yml/badge.svg)](https://github.com/jbooz/pulseboard/actions/workflows/security.yml/badge.svg)
 
 PulseBoard is a lightweight service-status and incident API/dashboard built for CS 471 (Software Engineering) to demonstrate repository workflow, CI/CD, containerization, security scanning, i18n, structured logging, and architecture documentation.
 
