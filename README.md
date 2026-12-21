@@ -19,3 +19,6 @@ PulseBoard is a lightweight service-status and incident API/dashboard built for 
 2. Install dependencies:
    ```bash
    npm install
+
+## Demo Notes
+- This project is a WIP
