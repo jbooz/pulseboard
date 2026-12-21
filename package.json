@@ -10,12 +10,12 @@
   "lint": "echo \"Add eslint here if needed\" && node -e \"process.exit(0)\""
   },
   "dependencies": {
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2"
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^22.10.5",
-    "typescript": "^5.7.2"
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   }
 }
