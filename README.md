@@ -5,7 +5,7 @@
 
 PulseBoard is a lightweight service-status and incident API/dashboard built for CS 471 (Software Engineering) to demonstrate repository workflow, CI/CD, containerization, security scanning, i18n, structured logging, and architecture documentation.
 
-- **Live URL:** `<live-url>` (update after deployment)
+- **Live URL:** https://pulseboard-o2nn.onrender.com
 - **Architecture:** [docs/architecture.md](docs/architecture.md)
 
 ## Features & Endpoints
